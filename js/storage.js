@@ -10,7 +10,7 @@
     WORKSPACE: 'classroom_display_workspace_v1',
     PRESETS: 'classroom_display_presets_v1',
     ROSTER: 'classroom_display_roster_v1',
-    SETTINGS: 'classroom_display_settings_v2',
+    SETTINGS: 'classroom_display_settings_v3',
   };
 
   // 기본 학생 명단 (처음 켰을 때 바로 테스트해 볼 수 있는 예시)
@@ -20,12 +20,12 @@
     '한예준', '오지아', '서주원', '신유나', '권민서', '황지호'
   ];
 
-  // 기본 화면 테마 및 배경 설정 (연한 오렌지색 + 밝은 교실 테마)
+  // 기본 화면 테마 및 배경 설정 (초록색 칠판 테마)
   const DEFAULT_SETTINGS = {
-    theme: 'theme-light', // theme-dark | theme-light | theme-chalkboard
-    bgType: 'gradient',   // gradient | color | image
-    bgValue: 'linear-gradient(135deg, #fff7ed 0%, #ffedd5 50%, #fed7aa 100%)',
-    overlayOpacity: 0,
+    theme: 'theme-chalkboard', // theme-dark | theme-light | theme-chalkboard
+    bgType: 'gradient',        // gradient | color | image
+    bgValue: 'linear-gradient(135deg, #13382c 0%, #1b4d3e 100%)',
+    overlayOpacity: 0.1,
     soundEnabled: true,
   };
 
